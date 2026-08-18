@@ -11,6 +11,9 @@ spec:
     matchLabels:
       app: californiabeans-argo-fixed-0818
   template:
+    spec:
+      nodeSelector:
+        kubernetes.io/arch: amd64
     metadata:
       labels:
         app: californiabeans-argo-fixed-0818
