@@ -16,7 +16,7 @@ spec:
         app: californiabeans-argo-fixed-0818
     spec:
       imagePullSecrets:
-      - name: californiabeans-argo-fixed-0818-registry
+      - name: californiabeans-fixed-0818c-registry
       containers:
       - name: app
         image: registry.beancs.com/hollowdata/californiabeans-fixed-0818c@sha256:071dd801c994e999b61d513db580b9a1579557cee1fbd134e6a13b178d300ec1
